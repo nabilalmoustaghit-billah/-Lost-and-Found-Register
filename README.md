@@ -6,6 +6,7 @@ class ItemReport:
         self.color = color
         self.location = location
         self.status = "Open"
+        self.linked_id = None
 
 
 class LostFoundRegister:
